@@ -15,9 +15,7 @@
 ---
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3A9B69&height=200&section=header&text=Welcome%20to%20my%20Digital%20Workspace&fontSize=40&animation=fadeIn&fontAlignY=35" width="100%" />
-
 </div>
-
 ## 🪐 About Me
 
 Passionate **AI Application Developer** & **Full-Stack Developer** building practical web applications powered by AI and LLM integrations. I enjoy transforming ideas into functional products using modern web technologies, backend development, and AI APIs.
@@ -89,7 +87,7 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
 <div align="center">
 
 *"The only way to do great work is to love what you do."* — **Steve Jobs**
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=228B57&height=30&section=footer" width="100%" />
-
+<a href="https://share.gemini.google/ZLARd0sVoySe">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=228B57&height=30&section=footer=Theme%20Special&fontSize=20&animation=fadeIn&fontAlignY=35" width="100%" />
+</a>
 </div>
