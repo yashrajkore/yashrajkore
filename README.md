@@ -64,7 +64,7 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=147A50&height=120&section=header&text=GitHub%20Stats&fontSize=30&animation=fadeIn&fontAlignY=35" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3A9B69&height=120&section=header&text=GitHub%20Stats&fontSize=30&animation=fadeIn&fontAlignY=35" width="100%" />
 
 
 <div align="center">
@@ -88,6 +88,6 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
 
 *"The only way to do great work is to love what you do."* — **Steve Jobs**
 
-[![Theme Special](https://capsule-render.vercel.app/api?type=rect&color=228B57&height=60&section=footer&text=Theme%20Special&fontSize=20&fontColor=FFFFFF)](https://share.gemini.google/ZLARd0sVoySe)
+[![Theme Special](https://capsule-render.vercel.app/api?type=rect&color=3A9B69&height=60&section=footer&text=Watch%20Theme%20Special%20->&fontSize=20&fontColor=FFFFFF)](https://share.gemini.google/ZLARd0sVoySe)
 
 </div>
