@@ -87,7 +87,7 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
 <div align="center">
 
 *"The only way to do great work is to love what you do."* — **Steve Jobs**
-<a href="https://share.gemini.google/ZLARd0sVoySe">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=228B57&height=30&section=footer=Theme%20Special&fontSize=20&animation=fadeIn&fontAlignY=35" width="100%" />
-</a>
+
+[![Theme Special](https://capsule-render.vercel.app/api?type=rect&color=228B57&height=60&section=footer&text=Theme%20Special&fontSize=20&fontColor=FFFFFF)](https://share.gemini.google/ZLARd0sVoySe)
+
 </div>
