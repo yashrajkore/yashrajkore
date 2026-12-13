@@ -20,56 +20,46 @@
 
 ## 🪐 About Me
 
-Passionate **Software Developer** building full-stack web applications and AI-powered solutions. I enjoy turning ideas into practical products, working with APIs, backend systems, and automation.
+Passionate **AI Application Developer** & **Full-Stack Developer** building practical web applications powered by AI and LLM integrations. I enjoy transforming ideas into functional products using modern web technologies, backend development, and AI APIs.
 
-- 🔭 **Currently**: Strengthening JavaScript & full-stack development
-- 🤖 **Interests**: AI Applications • Backend Development • Product Building
-- 💻 **Tech**: Java • Python • JavaScript • Flask • Node.js • Express.js • SQL
-- 🧠 **Currently learning**: React • MongoDB • Full-Stack Architecture
+- 🔭 Currently: Building AI-powered web applications using JavaScript, Python & Flask
+- 🤖 Interests: AI Application Development • LLM Integration • Backend Development
+- 💻 Tech Stack: Python • JavaScript • Flask • Gemini API • REST APIs • SQL • Java
+- 🌱 Currently exploring: React.js • Generative AI • Modern Full-Stack Development
 
 ---
+
 
 ## 🛠 Tech Arsenal
 
 <div align="center">
 
 ### 💻 Programming Languages
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,js,c,html,css" />
-  </a>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,java,html,css" />
 </p>
 
-### 🚀 Libraries & Frameworks
+### 🚀 Frameworks & Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,nodejs,express" />
+</p>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
-  </a>
+### 🤖 AI & API Integration
+<p>
+  <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM_Integration-444444?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST_APIs-444444?style=for-the-badge" />
 </p>
 
 ### 🗄️ Databases
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=sqlite,mysql" />
-  </a>
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,mysql" />
 </p>
 
 ### 🛠 Developer Tools
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vercel,azure" />
-  </a>
-</p>
-
-### 📊 Development Platforms/Environments
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,eclipse,idea"/>
-  </a>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://img.shields.io/badge/Render-444444?style=for-the-badge&logo=render&logoColor=white" />
 </p>
 
 </div>
