@@ -16,6 +16,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3A9B69&height=200&section=header&text=Welcome%20to%20my%20Digital%20Workspace&fontSize=40&animation=fadeIn&fontAlignY=35" width="100%" />
 </div>
+
 ## 🪐 About Me
 
 Passionate **AI Application Developer** & **Full-Stack Developer** building practical web applications powered by AI and LLM integrations. I enjoy transforming ideas into functional products using modern web technologies, backend development, and AI APIs.
