@@ -69,9 +69,9 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
 
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yashrajkore&theme=vue&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yashrajkore&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrajkore&theme=vue&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
+  ![](https://github-readme-stats.vercel.app/api/top-langs/?username=yashrajkore&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 </div>
 
 ---
