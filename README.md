@@ -78,7 +78,7 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
 
   <br/>
 
-  <img src="https://komarev.com/ghpvc/?username=yashrajkore&label=Profile%20Views&color=green&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=yashrajkore&label=Profile%20Views&color=087443&style=for-the-badge" alt="Profile Views" />
 
 
 </div>
