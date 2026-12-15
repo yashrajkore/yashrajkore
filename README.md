@@ -79,9 +79,9 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
   <br/>
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashrajkore&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact&card_width=400"
-    alt="Top Languages"
-    width="55%"
+    src="https://github-readme-stats.vercel.app/api?username=yashrajkore&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Stats"
+    width="49%"
   />
 
 </div>
