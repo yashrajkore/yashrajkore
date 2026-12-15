@@ -71,14 +71,14 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
 <div align="center">
 
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=yashrajkore&theme=tokyonight&hide_border=true"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=yashrajkore&theme=gotham&hide_border=true"
     alt="GitHub Streak Stats"
     width="75%"
   />
 
   <br/>
 
-  <img src="https://komarev.com/ghpvc/?username=yashrajkore&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=yashrajkore&label=Profile%20Views&color=green&style=for-the-badge" alt="Profile Views" />
 
 
 </div>
