@@ -78,6 +78,11 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
 
   <br/>
 
+  <img src="https://github-profile-trophy.vercel.app/?username=danishmua23&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="90%" />
+
+
+  <br/>
+
   <img src="https://komarev.com/ghpvc/?username=yashrajkore&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
 
 
