@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Intro-Software%20Developer-10413B?style=for-the-badge&logo=codeforces&logoColor=white" />
   <img src="https://img.shields.io/badge/Focus-AI%20%26%20Web-0B302C?style=for-the-badge&logo=target&logoColor=white" />
-  <img src="https://img.shields.io/badge/Passion-Problem%20Solving-087443?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Passion-Problem%20Solving-087443?style=for-the-badge&logo=idea&logoColor=white" />
 </p>
 
 <p align="center">
