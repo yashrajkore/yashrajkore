@@ -45,7 +45,7 @@ Passionate **AI Application Developer** & **Full-Stack Developer** building prac
 
 ### 🤖 AI & API Integration
 <p>
-  <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini_API-087443?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/LLM_Integration-444444?style=for-the-badge" />
   <img src="https://img.shields.io/badge/REST_APIs-444444?style=for-the-badge" />
 </p>
